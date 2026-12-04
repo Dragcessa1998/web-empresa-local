@@ -4,8 +4,6 @@
 
 Web de **Horno de Barrio**, una panadería de barrio. Es la práctica de Git y GitHub de Despliegue de aplicaciones web (U2 A1).
 
-![Portada para GitHub de Horno de Barrio](img/github-social-preview.png)
-
 Repositorio: https://github.com/Dragcessa1998/web-empresa-local
 
 ## Archivos
